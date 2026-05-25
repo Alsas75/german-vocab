@@ -1,0 +1,45 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=DM+Sans:wght@300;400;500&display=swap');
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+/* Тёмная тема (по умолчанию) */
+:root[data-theme="dark"] {
+  --bg:           #0f0f0f;
+  --surface:      rgba(255,255,255,0.04);
+  --border:       rgba(255,255,255,0.08);
+  --text:         #ffffff;
+  --text-muted:   rgba(255,255,255,0.4);
+  --accent:       #2563eb;
+  --accent-hover: #1d4ed8;
+  --drawer-bg:    #141414;
+  --card-bg:      rgba(255,255,255,0.03);
+  --error-bg:     rgba(239,68,68,0.1);
+  --error-border: rgba(239,68,68,0.3);
+  --error-text:   #f87171;
+}
+
+/* Светлая тема */
+:root[data-theme="light"] {
+  --bg:           #f5f5f5;
+  --surface:      rgba(0,0,0,0.04);
+  --border:       rgba(0,0,0,0.1);
+  --text:         #111111;
+  --text-muted:   rgba(0,0,0,0.45);
+  --accent:       #2563eb;
+  --accent-hover: #1d4ed8;
+  --drawer-bg:    #ffffff;
+  --card-bg:      #ffffff;
+  --error-bg:     rgba(239,68,68,0.08);
+  --error-border: rgba(239,68,68,0.3);
+  --error-text:   #dc2626;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'DM Sans', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  transition: background 0.3s, color 0.3s;
+}
+
+a { color: inherit; text-decoration: none; }
